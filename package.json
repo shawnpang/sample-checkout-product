@@ -1,0 +1,8 @@
+{
+  "name": "sample-checkout-product",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Non-custodial stablecoin donations — sample checkout product",
+  "license": "MIT"
+}
