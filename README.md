@@ -1,6 +1,6 @@
 # Sample Checkout Product
 
-A non-custodial, open-source checkout page for stablecoin donations. Based on [Buy Me a Bagel](https://github.com/allscale-io/buy_me_a_bagel).
+A non-custodial, open-source checkout page for stablecoin donations.
 
 ## Features
 
@@ -20,7 +20,7 @@ A non-custodial, open-source checkout page for stablecoin donations. Based on [B
 
 ## Payment Integration
 
-The API endpoints in `api/checkout.js` and `api/status.js` are currently stubbed out. To enable real payments, integrate with a payment provider like [Allscale](https://allscale.io).
+The API endpoints in `api/checkout.js` and `api/status.js` are currently stubbed out. To enable real payments, integrate with a payment provider.
 
 ## Project Structure
 

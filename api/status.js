@@ -8,7 +8,7 @@ export default async function handler(req, res) {
     return res.status(400).json({ error: "Missing intent_id" });
   }
 
-  // TODO: Integrate with payment provider (e.g. Allscale)
+  // TODO: Integrate with payment provider
   // For now, return a stub response
   return res.status(200).json({
     status: 1, // CREATED

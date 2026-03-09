@@ -38,7 +38,7 @@ export default async function handler(req, res) {
     return res.status(400).json({ error: "Invalid amount" });
   }
 
-  // TODO: Integrate with payment provider (e.g. Allscale)
+  // TODO: Integrate with payment provider
   // For now, return a stub response
   const intentId = `intent_${Date.now()}_${crypto.randomUUID().slice(0, 8)}`;
 
